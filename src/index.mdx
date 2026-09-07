@@ -1,0 +1,74 @@
+---
+$schema: https://holocron.so/frontmatter.json
+prompt: |
+  Recreate the Collabute docs overview from @https://collabute.ai/docs.
+  Keep the docs map, integrations list, access model, and reading order.
+title: Docs map for Collabute product teams
+sidebarTitle: Overview
+description: See the docs map, access model, and recommended reading order.
+icon: "lucide:book-open"
+---
+
+These docs are for users who need to **install Collabute**, connect integrations, and use them in chat.
+
+<Aside>
+<Tip>
+Start with [Installation](./installation.mdx), then [Getting Started](./getting-started.mdx). Open an integration page only after the first chat test works.
+</Tip>
+</Aside>
+
+## Documentation map
+
+<CardGroup cols={2}>
+  <Card title='Installation' icon='lucide:download' href='./installation.mdx'>
+    Install the app and sign in.
+  </Card>
+  <Card title='Getting Started' icon='lucide:rocket' href='./getting-started.mdx'>
+    Connect your first integration and run validation checks.
+  </Card>
+  <Card title='Developer resources' icon='lucide:code' href='./developers.mdx'>
+    OpenAPI, MCP, public API, and agent onboarding.
+  </Card>
+  <Card title='Troubleshooting' icon='lucide:wrench' href='./troubleshooting.mdx'>
+    Fix connection, permission, and empty-data issues.
+  </Card>
+</CardGroup>
+
+Provider-specific setup lives under **Integrations**: [Vercel](./integrations/vercel.mdx), [Google](./integrations/google.mdx), [Linear](./integrations/linear.mdx), [Slack](./integrations/slack.mdx), and [MCP](./integrations/coding-tools.mdx).
+
+## Integrations currently covered
+
+| Integration            | What it is for                                              |
+| ---------------------- | ----------------------------------------------------------- |
+| **Vercel**             | Deployments, build failures, runtime triage, preview checks |
+| **Google**             | Calendar and email context                                  |
+| **Linear**             | Issue and task workflows                                    |
+| **Slack**              | Channel and thread context                                  |
+| **Coding Tools (MCP)** | Codex, Cursor, and Claude access to Collabute context       |
+
+## Access model
+
+- **Org admins and owners** usually connect integrations.
+- **Members** use integrations only if role policy allows it.
+- Access is **scoped per integration**, not globally.
+
+```diagram
+  Admin / Owner                         Member
+  ┌─────────────────────┐               ┌─────────────────────┐
+  │ Settings >          │               │ Chat with connected │
+  │ Integrations        │               │ tools, if policy    │
+  │ Connect / disconnect│               │ allows that tool    │
+  └──────────┬──────────┘               └──────────▲──────────┘
+             │                                     │
+             ▼                                     │
+     Per-integration role policy ─────────────────►┘
+     (Member / Admin / Owner)
+```
+
+## Recommended reading order
+
+1. Read **[Installation](./installation.mdx)**.
+2. Read **[Getting Started](./getting-started.mdx)**.
+3. Read **[Collabute developer resources](./developers.mdx)** if you are connecting an agent or API.
+4. Open the specific integration pages your team enabled.
+5. Use **[Troubleshooting](./troubleshooting.mdx)** when a flow fails.

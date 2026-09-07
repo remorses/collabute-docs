@@ -1,0 +1,82 @@
+{
+  "$schema": "https://holocron.so/docs.json",
+  "name": "Collabute",
+  "description": "Proactive AI teammate for product teams. Capture context, connect tools, and ship from meeting to done.",
+  "favicon": "/favicon.ico",
+  "logo": {
+    "light": "/logo.png",
+    "dark": "/logo.png",
+    "href": "https://collabute.ai",
+    "text": "Collabute"
+  },
+  "colors": {
+    "primary": "#171717",
+    "light": "#f5f5f5",
+    "dark": "#171717"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "fonts": {
+    "family": "Plus Jakarta Sans",
+    "weight": 500
+  },
+  "icons": { "library": "lucide" },
+  "assistant": { "enabled": true },
+  "navbar": {
+    "links": [
+      { "label": "Home", "href": "https://collabute.ai/" },
+      { "label": "Pricing", "href": "https://collabute.ai/pricing" },
+      { "label": "About us", "href": "https://collabute.ai/about" }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Try for free",
+      "href": "https://collabute.ai/signup"
+    }
+  },
+  "footer": {
+    "socials": {}
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "lucide:book-open",
+        "groups": [
+          {
+            "group": "Overview",
+            "icon": "lucide:sparkles",
+            "pages": [
+              "index",
+              "installation",
+              "getting-started",
+              "developers"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "icon": "lucide:blocks",
+            "pages": [
+              "integrations/vercel",
+              "integrations/google",
+              "integrations/linear",
+              "integrations/slack",
+              "integrations/coding-tools"
+            ]
+          },
+          {
+            "group": "Help",
+            "icon": "lucide:circle-help",
+            "pages": ["troubleshooting"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "lucide:server",
+        "openapi": "openapi.json"
+      }
+    ]
+  }
+}

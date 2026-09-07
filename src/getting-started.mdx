@@ -1,0 +1,71 @@
+---
+$schema: https://holocron.so/frontmatter.json
+prompt: |
+  Recreate the Collabute getting started guide from @https://collabute.ai/docs/getting-started.
+  Cover role checks, connect flow, role policy, and chat validation prompts.
+title: Connect your first Collabute integration
+sidebarTitle: Getting Started
+description: Connect your first integration and validate end-to-end access.
+icon: "lucide:rocket"
+---
+
+This page is for **first-time integration setup** after app installation.
+
+<Aside>
+<Info>
+If you cannot connect or use an integration, ask an admin to update **role access** first.
+</Info>
+</Aside>
+
+## Step 1: Confirm your role and permission
+
+- **Admin / Owner**: can connect and disconnect org-level integrations.
+- **Member**: can use integrations only if your org policy allows it.
+
+## Step 2: Open integration settings
+
+1. Open the **Collabute app**.
+2. Go to **Settings > Integrations**.
+3. Select the provider to configure.
+
+## Step 3: Connect the provider account
+
+<Steps>
+  <Step title='Start Connect'>
+    Click **Connect**.
+  </Step>
+  <Step title='Authorize the provider'>
+    Complete provider authorization in the browser.
+  </Step>
+  <Step title='Confirm Connected'>
+    Return to Collabute and confirm status is **Connected**.
+  </Step>
+</Steps>
+
+## Step 4: Choose who can use it (admin only)
+
+Set allowed roles per integration:
+
+- **Member**
+- **Admin**
+- **Owner**
+
+## Step 5: Validate with a quick chat test
+
+Run one simple prompt per connected integration:
+
+| Integration | Validation prompt                                    |
+| ----------- | ---------------------------------------------------- |
+| **Vercel**  | `Show my latest production deployment status.`       |
+| **Google**  | `What's on my calendar today?`                       |
+| **Linear**  | `Show my overdue Linear tasks.`                      |
+| **Slack**   | `Search Slack for updates about onboarding rollout.` |
+
+Then open the matching page: [Vercel](./integrations/vercel.mdx), [Google](./integrations/google.mdx), [Linear](./integrations/linear.mdx), or [Slack](./integrations/slack.mdx).
+
+## Setup failure checklist
+
+- Re-open the connect flow and complete it in the **same session**.
+- Confirm the connected provider account has workspace, project, or channel access.
+- Ask admin to verify **integration role settings**.
+- Check provider-specific docs and **[Troubleshooting](./troubleshooting.mdx)**.

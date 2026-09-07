@@ -1,0 +1,67 @@
+---
+$schema: https://holocron.so/frontmatter.json
+prompt: |
+  Recreate the Collabute Slack integration docs from
+  @https://collabute.ai/docs/integrations/slack.
+title: Slack channel and thread context in Collabute
+sidebarTitle: Slack
+description: Conversation context and communication workflows.
+icon: /icons/slack.svg
+---
+
+Use Slack integration to bring **conversation context** into decisions and follow-up.
+
+<Aside>
+<Note>
+Private channels stay empty until the Slack app is **invited** to that channel.
+</Note>
+</Aside>
+
+## Best for
+
+- Searching channels for recent updates
+- Summarizing thread decisions and blockers
+- Pulling message context into planning conversations
+
+## Requirements
+
+- Slack **workspace membership**
+- Slack app approved for the workspace
+- Collabute role allowed by org integration policy
+
+## Connect Slack
+
+<Steps>
+  <Step title='Open Integrations'>
+    Open **Settings > Integrations**.
+  </Step>
+  <Step title='Select Slack'>
+    Select **Slack**.
+  </Step>
+  <Step title='Approve the workspace'>
+    Click **Connect** and approve workspace authorization.
+  </Step>
+  <Step title='Confirm status'>
+    Return to Collabute and confirm status is **Connected**.
+  </Step>
+</Steps>
+
+## Validate connection
+
+- `Search Slack for launch blocker updates this week.`
+- `What are the latest messages in #product-ops?`
+- `Show replies in this thread and summarize decisions.`
+
+## Common issues
+
+- **No channels/messages**: the connected workspace or app does not have access.
+- **Missing private channels**: app is not invited or private channel access not granted.
+- **Access denied in Collabute**: role restricted by org integration policy.
+
+## Prompt quality tips
+
+- Include **channel name and timeframe**.
+- Include keywords or thread links when possible.
+- Avoid broad prompts like `search everything`.
+
+Need a broader diagnosis path? Use **[Troubleshooting](../troubleshooting.mdx)**.

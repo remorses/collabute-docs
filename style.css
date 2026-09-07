@@ -1,0 +1,70 @@
+/* Collabute docs — match collabute.ai tokens */
+@reference "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: oklch(100% 0 0);
+  --foreground: oklch(14.5% 0 0);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(14.5% 0 0);
+  --primary: oklch(20.5% 0 0);
+  --primary-foreground: oklch(98.5% 0 0);
+  --secondary: oklch(97% 0 0);
+  --muted: oklch(97% 0 0);
+  --muted-foreground: oklch(55.6% 0 0);
+  --accent: oklch(97% 0 0);
+  --border: oklch(92.2% 0 0);
+  --input: oklch(92.2% 0 0);
+  --ring: oklch(70.8% 0 0);
+  --sidebar: oklch(98.5% 0 0);
+  --sidebar-foreground: oklch(14.5% 0 0);
+  --sidebar-primary: oklch(20.5% 0 0);
+  --sidebar-accent: oklch(97% 0 0);
+  --sidebar-border: oklch(92.2% 0 0);
+  --radius: 0.625rem;
+  --weight-heading: 700;
+  --sidebar-link-radius: 0.5rem;
+  --sidebar-hover-background: oklch(97% 0 0);
+  --sidebar-active-background: oklch(97% 0 0);
+
+  @variant dark {
+    --background: oklch(14.1% 0.005 285.823);
+    --foreground: oklch(98.5% 0 0);
+    --card: oklch(17.8% 0.004 285.823);
+    --card-foreground: oklch(98.5% 0 0);
+    --primary: oklch(98.5% 0 0);
+    --primary-foreground: oklch(20.5% 0 0);
+    --secondary: oklch(26.9% 0.006 285.885);
+    --muted: oklch(26.9% 0.006 285.885);
+    --muted-foreground: oklch(70.8% 0 0);
+    --accent: oklch(26.9% 0.006 285.885);
+    --border: oklch(26.9% 0.006 285.885);
+    --input: oklch(26.9% 0.006 285.885);
+    --sidebar: oklch(17.8% 0.004 285.823);
+    --sidebar-foreground: oklch(98.5% 0 0);
+    --sidebar-primary: oklch(98.5% 0 0);
+    --sidebar-accent: oklch(26.9% 0.006 285.885);
+    --sidebar-border: oklch(26.9% 0.006 285.885);
+    --sidebar-hover-background: oklch(26.9% 0.006 285.885);
+    --sidebar-active-background: oklch(26.9% 0.006 285.885);
+  }
+}
+
+.slot-navbar-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-color: transparent;
+  border-radius: 9999px;
+}
+
+.slot-navbar-primary:hover {
+  color: var(--primary-foreground);
+  border-color: transparent;
+  opacity: 0.9;
+}
+
+.slot-logo span {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}

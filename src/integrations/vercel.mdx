@@ -1,0 +1,71 @@
+---
+$schema: https://holocron.so/frontmatter.json
+prompt: |
+  Recreate the Collabute Vercel integration docs from
+  @https://collabute.ai/docs/integrations/vercel.
+title: Vercel deployments and runtime triage in Collabute
+sidebarTitle: Vercel
+description: Deployments, build logs, runtime incidents, and preview checks.
+icon: /icons/vercel.svg
+---
+
+Use this integration for **deployment visibility** and runtime incident triage.
+
+<Aside>
+<Note>
+You cannot trigger deployments or change Vercel resources from chat. Collabute is **read-only** here.
+</Note>
+</Aside>
+
+## Best for
+
+- Checking latest deployment state by **project and environment**
+- Diagnosing **build failures** quickly
+- Reviewing runtime errors and access-link checks for **preview URLs**
+
+## Requirements
+
+- Vercel account with access to the target **team and project**
+- Collabute role allowed by org integration policy
+
+## Connect Vercel
+
+<Steps>
+  <Step title='Open Integrations'>
+    Open **Settings > Integrations**.
+  </Step>
+  <Step title='Select Vercel'>
+    Select **Vercel**.
+  </Step>
+  <Step title='Authorize'>
+    Click **Connect** and complete authorization.
+  </Step>
+  <Step title='Confirm status'>
+    Return to Collabute and confirm status is **Connected**.
+  </Step>
+</Steps>
+
+## Validate connection
+
+- `What is the latest production deployment status for project X?`
+- `Why did the latest deploy fail?`
+- `Show production 500 errors from the last hour.`
+
+## What you can do
+
+- View deployments, build details, and runtime issues.
+- You cannot trigger deployments or change Vercel resources from chat.
+
+## Common issues
+
+- **Not connected**: OAuth flow not completed, token expired, or integration disconnected.
+- **No deployments/logs**: wrong project or team context, or no recent activity.
+- **Access denied**: role restricted by Collabute org integration policy.
+
+## Prompt quality tips
+
+- Include **project and environment** in the prompt.
+- Add a time window, for example `last 60 minutes`.
+- Add filters (status code, level, request ID) to reduce noise.
+
+If status stays disconnected, use **[Troubleshooting](../troubleshooting.mdx)**.

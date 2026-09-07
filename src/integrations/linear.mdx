@@ -1,0 +1,62 @@
+---
+$schema: https://holocron.so/frontmatter.json
+prompt: |
+  Recreate the Collabute Linear integration docs from
+  @https://collabute.ai/docs/integrations/linear.
+title: Linear issues and meeting follow-through in Collabute
+sidebarTitle: Linear
+description: Issue and task workflows tied to your meeting outcomes.
+icon: /icons/linear.svg
+---
+
+Use Linear integration to convert discussions into **tracked execution**.
+
+<Aside>
+<Warning>
+If no **default team** is set, task create and assign actions may be limited.
+</Warning>
+</Aside>
+
+## Best for
+
+- Reviewing overdue or assigned work
+- Creating and updating issues from chat context
+- Assigning ownership and priority on action items
+
+## Requirements
+
+- Linear **workspace membership**
+- Collabute role allowed by org integration policy
+
+## Connect Linear
+
+<Steps>
+  <Step title='Open Integrations'>
+    Open **Settings > Integrations**.
+  </Step>
+  <Step title='Select Linear'>
+    Select **Linear** and click **Connect**.
+  </Step>
+  <Step title='Authorize and pick a team'>
+    Complete authorization. Select your **default team** if prompted.
+  </Step>
+</Steps>
+
+## Validate connection
+
+- `Show my overdue Linear tasks.`
+- `Create a Linear issue for this bug summary.`
+- `Assign this task to Sarah and set priority high.`
+
+## Team configuration note
+
+- If no default team is set, task actions may be limited.
+- Admin should set one **default team** for predictable behavior.
+
+## Common issues
+
+- **Connected but no tasks**: wrong default team or workspace mapping.
+- **Assignee not found**: user is not in selected team or workspace.
+- **Access denied**: role restricted by org integration policy.
+
+See **[Troubleshooting](../troubleshooting.mdx)** if assignees or teams do not resolve.
